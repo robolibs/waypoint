@@ -1,0 +1,39 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jetify-com/devbox/0.14.1/.schema/devbox.schema.json",
+  "packages": [
+    "cmake@latest",
+    "pkgconfig@latest",
+    "clang@latest",
+    "clang-tools@latest",
+    "gcc@13.3",
+    "gcc.cc.lib",
+    "stdenv@latest",
+    "boost@latest",
+    "boost.dev",
+    "arrow-cpp@latest",
+    "zeromq@latest",
+    "cppzmq@latest",
+    "rerun@latest",
+    "tbb@latest",
+    "spdlog@latest",
+    "spdlog.dev",
+    "fmt@latest",
+    "fmt.dev",
+    "tbb.dev",
+    "cli11@latest",
+    "libsodium@latest",
+    "ipopt@latest",
+    "cppad@latest",
+    "eigen@latest"
+  ],
+  "shell": {
+    "init_hook": [
+      "echo 'Welcome to devbox!' > /dev/null"
+    ],
+    "scripts": {
+      "test": [
+        "echo \"Error: no test specified\" && exit 1"
+      ]
+    }
+  }
+}
