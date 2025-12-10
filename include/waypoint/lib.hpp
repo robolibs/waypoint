@@ -1,6 +1,6 @@
 #include <string>
 
-namespace navplan {
+namespace waypoint {
 
 std::string hello();
 

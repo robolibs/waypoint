@@ -11,20 +11,8 @@
     "boost@latest",
     "boost.dev",
     "arrow-cpp@latest",
-    "zeromq@latest",
-    "cppzmq@latest",
     "rerun@latest",
-    "tbb@latest",
-    "spdlog@latest",
-    "spdlog.dev",
-    "fmt@latest",
-    "fmt.dev",
-    "tbb.dev",
     "cli11@latest",
-    "libsodium@latest",
-    "ipopt@latest",
-    "cppad@latest",
-    "eigen@latest"
   ],
   "shell": {
     "init_hook": [
